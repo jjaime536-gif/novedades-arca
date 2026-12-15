@@ -1,0 +1,96 @@
+{
+  "actualizado": "2026-12-15",
+  "dias": [
+    {
+      "fecha": "15/12/2026", "fechaISO": "2026-12-15",
+      "titular": "ARCA crea el Certificado Digital de Ingresos Laborales para el personal de casas particulares",
+      "resumen": "La única novedad del día es la RG 5936: las trabajadoras de casas particulares podrán descargar un certificado de ingresos con código QR.",
+      "items": [
+        {"tipo": "Resolución General", "numero": "5936/2026", "impacto": "medio",
+         "titulo": "Certificado Digital de Ingresos Laborales para casas particulares",
+         "resumen": "El personal de casas particulares puede obtener el Certificado Digital de Ingresos Laborales (CDIL), además de la constancia de aportes y el recibo de sueldo electrónico. Tiene código QR para verificar su validez y reúne las relaciones laborales registradas de los últimos seis meses.",
+         "afecta": "Trabajadoras y trabajadores de casas particulares (Ley 26.844) y sus empleadores",
+         "vigencia": "Desde el 16/12/2026",
+         "claves": "No crea obligaciones nuevas. Conviene tener al día el alta y los pagos en el Registro de Casas Particulares, porque el certificado sale de esos datos.",
+         "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351828/20261215"}
+      ]
+    },
+    {
+      "fecha": "11/12/2026", "fechaISO": "2026-12-11",
+      "titular": "ARCA adelanta al 23/12 los vencimientos del 24 y 29 de diciembre",
+      "resumen": "La RG 5934 adelanta al miércoles 23/12 varios vencimientos, entre ellos el IVA de noviembre para CUIT terminadas en 8 y 9.",
+      "items": [
+        {"tipo": "Resolución General", "numero": "5934/2026", "impacto": "alto",
+         "titulo": "Se adelantan al 23 de diciembre los vencimientos del 24 y 29 de diciembre",
+         "resumen": "Con carácter de excepción, vencen el 23/12/2026 las obligaciones que vencían el 24 y el 29: IVA régimen general de noviembre (CUIT 8 y 9), ingreso diferido del IVA de Micro y Pequeñas Empresas de septiembre (CUIT 8 y 9) e IVA de la actividad agropecuaria (CUIT 8 y 9). También alcanza impuestos internos a los cigarrillos y el anticipo de combustibles.",
+         "afecta": "Responsables inscriptos en IVA con CUIT terminada en 8 y 9, productores agropecuarios, sector tabacalero y de combustibles",
+         "vigencia": "Nuevo vencimiento: miércoles 23/12/2026",
+         "claves": "Si tu CUIT termina en 8 o 9, tené los fondos listos para el 23/12. El monotributo no cambia.",
+         "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351691/20261211"},
+        {"tipo": "Resolución General Conjunta", "numero": "5935/2026", "impacto": "bajo",
+         "titulo": "IGJ y ARCA: nuevo procedimiento para asignar CUIT a personas jurídicas",
+         "resumen": "Las sociedades que se inscriben en la IGJ (CABA) obtienen la CUIT por un trámite conjunto IGJ-ARCA. Para las SAS con instrumento modelo la solicitud es automática.",
+         "afecta": "Sociedades que se inscriben ante la IGJ; no alcanza a los trámites en Catamarca",
+         "vigencia": "Desde el 11/12/2026",
+         "claves": "",
+         "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351692/20261211"}
+      ]
+    },
+    {
+      "fecha": "09/12/2026", "fechaISO": "2026-12-09",
+      "titular": "Los exportadores podrán usar la devolución de IVA exportación para pagar el IVA de importación",
+      "resumen": "La RG 5932 permite afectar devoluciones de IVA por exportaciones al pago del IVA y percepciones de importaciones. Rige desde el 11/01/2027.",
+      "items": [
+        {"tipo": "Resolución General", "numero": "5932/2026", "impacto": "medio",
+         "titulo": "Devolución de IVA exportación para pagar impuestos de importación",
+         "resumen": "Los exportadores pueden pedir que las devoluciones de IVA ya autorizadas se pasen a la cuenta del Sistema MALVINA para cancelar el IVA y las percepciones de IVA y Ganancias de sus importaciones definitivas. Es optativo.",
+         "afecta": "Exportadores con devoluciones autorizadas que además importan",
+         "vigencia": "Desde el 11/01/2027",
+         "claves": "Solo interesa si tu empresa exporta e importa.",
+         "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351495/20261209"}
+      ]
+    },
+    {
+      "fecha": "03/12/2026", "fechaISO": "2026-12-03",
+      "titular": "Se crea un consejo que calculará cuántos impuestos hay en los precios",
+      "resumen": "Sin normas impositivas de ARCA. La Res. 506 (Transparencia Fiscal al Consumidor) es solo informativa.",
+      "items": [
+        {"tipo": "Resolución", "numero": "506/2026", "impacto": "bajo",
+         "titulo": "Transparencia Fiscal al Consumidor: se crea el \"Agente de Cálculo\"",
+         "resumen": "Un consejo asesor armará una matriz con la incidencia de impuestos indirectos y tasas en los precios al consumidor. Es solo informativa y no genera obligaciones.",
+         "afecta": "Comercios que venden a consumidores finales",
+         "vigencia": "Desde el 03/12/2026; la matriz todavía no se publicó",
+         "claves": "",
+         "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351315/20261203"}
+      ]
+    },
+    {
+      "fecha": "30/11/2026", "fechaISO": "2026-11-30",
+      "titular": "Bono previsional de diciembre para jubilados",
+      "resumen": "Sin normas impositivas de ARCA. Se otorga un bono de hasta $70.000 a jubilados y pensionados.",
+      "items": [
+        {"tipo": "Decreto", "numero": "1432/2026", "impacto": "bajo",
+         "titulo": "Bono extraordinario previsional de diciembre 2026",
+         "resumen": "Bono de hasta $70.000 para jubilados y pensionados de ANSES, que se cobra en diciembre. No remunerativo y sin descuentos.",
+         "afecta": "Jubilados y pensionados de ANSES",
+         "vigencia": "Se cobra en diciembre de 2026",
+         "claves": "",
+         "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351018/20261130"}
+      ]
+    },
+    {
+      "fecha": "25/11/2026", "fechaISO": "2026-11-25",
+      "titular": "Cambia cómo se acredita la condición MiPyME para el Fondo de Asistencia Laboral",
+      "resumen": "La RG 5928 define qué necesita un empleador para aplicar la alícuota MiPyME del FAL y suma a las entidades sin fines de lucro.",
+      "items": [
+        {"tipo": "Resolución General", "numero": "5928/2026", "impacto": "alto",
+         "titulo": "Fondo de Asistencia Laboral (FAL): cómo acreditar la condición MiPyME",
+         "resumen": "Para aplicar la alícuota MiPyME del FAL el empleador necesita Certificado MiPyME vigente en el período y estar caracterizado en el Sistema Registral. Las entidades sin fines de lucro (asociaciones civiles, fundaciones, mutuales, consorcios) deben tramitar la calificación ante la Secretaría PyME.",
+         "afecta": "Empleadores PyME y entidades sin fines de lucro con empleados",
+         "vigencia": "Desde el 25/11/2026",
+         "claves": "Revisá en Sistema Registral → Caracterizaciones que figure tu condición MiPyME. Si sos un club o asociación con personal, tramitá la calificación.",
+         "link": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350768/20261125"}
+      ]
+    }
+  ]
+}
